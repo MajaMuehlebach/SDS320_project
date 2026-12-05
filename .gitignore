@@ -17,5 +17,6 @@
 # Course notebooks
 /notebooks/course/*
 
-# for now: results
+# for now: results and entire data folder
+/data/*
 /results/*
