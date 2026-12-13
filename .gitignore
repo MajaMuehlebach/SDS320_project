@@ -8,8 +8,9 @@
 # Processed geospatial raster and vector data
 /data/processed/*
 
-# Training data 
-/data/training/*
+# All Training data 
+/data/training_01_025/*
+/data/training_v1_subset/*
 
 # Downloaded data in notebooks folder
 /notebooks/data/*
@@ -17,6 +18,5 @@
 # Course notebooks
 /notebooks/course/*
 
-# for now: results and entire data folder
-/data/*
-/results/*
+# Tif results
+/results/maps/*
