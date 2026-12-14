@@ -29,6 +29,11 @@ OSM building polygons and NDVI thresholds (0.1–0.25) were used to create a thr
 ---
 ## Repository structure
 
+The notebook files are ordered to topics with the first number. Depending on the subcategory of that topic they also carry a letter and depending on the version another number.  
+In the beginning of each notebook there is a description on when to use the following notebook. Additionally, notebooks marked with *colab* in their name just represent the visualizations and runs from Google Colab.  
+
+In general, the notebooks are ordered according to how one works through the SDS lifecycle, it should therefore be worked through in that order.
+
 SDS320_project/  
 ├── README.md  
 ├── environment.yml  
@@ -40,22 +45,6 @@ SDS320_project/
 │   └── training/  
 ├── models/  
 ├── notebooks/  
-│   ├── 01a1_general_vexcel_download.ipynb  
-│   ├── 01a2_vexcel_download_colab_allmend.ipynb  
-│   ├── 01a3_vexcel_download_colab_kriens.ipynb  
-│   ├── 01b_limited_vexcel_import.ipynb  
-│   ├── 01c_loadScratch.ipynb  
-│   ├── 01d_vector_data_acq.ipynb  
-│   ├── 02a_raster_calculations.ipynb  
-│   ├── 02b_ndvi_threshold_trials.ipynb  
-│   ├── 02c1_semantic_training_data.ipynb  
-│   ├── 02c2_semantic_training_data_colab_01_025.ipynb  
-│   ├── 03a1_train_semantic_segm.ipynb  
-│   ├── 03a2_train_semantic_segm_colab20ep.ipynb  
-│   ├── 03a3_train_semantic_segm_colab30ep.ipynb  
-│   ├── 03b2_infer_segm_colab_20ep.ipynb  
-│   ├── 03b3_infer_segm_colab_allmend.ipynb  
-│   └── 03b4_infer_segm_colab_kriens.ipynb  
 └── results/  
 
 ---
