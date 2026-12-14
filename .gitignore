@@ -20,3 +20,4 @@
 
 # Tif results
 /results/maps/*
+/results/predictions/*
