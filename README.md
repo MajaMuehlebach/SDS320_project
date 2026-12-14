@@ -73,8 +73,10 @@ Open Jupyter Lab or VS Code and run the scripts from top down to recreate the an
 
 ---
 ## Results
-The model shows decreasing training and validation losses, indicating that the model learned successfully. However, there are certain limitations and instabilities in the model performance. Overall, the model seems to be able to detect most green roof surfaces, but tends to overestimate the coverage.
+The model shows decreasing training and validation losses, indicating that the model learned successfully. However, there are certain limitations and instabilities in the model performance. Overall, the model seems to be able to detect most green roof surfaces, but tends to overestimate the coverage.  
+
 Visualizations for the final model output (inference on test area) can be found under *results/figures/*
+
 ---
 ## Limitations
 Important limitations of this project include:
