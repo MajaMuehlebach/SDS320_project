@@ -63,15 +63,31 @@ SDS320_project/
 
 ---
 ## How to run
-environment setup and order of notebooks/scripts
+Specific spatial software packages are required for this project, they are all listed in the *environment.yml* file
+For recreating this project, please open a new Anaconda prompt window and follow these steps:
+
+Clone this environment:
+> conda create --clone sdsproj-env --name sdsproj-env-clone
+
+Activate the environment
+> conda activate sdsproj-env-clone
+
+Open Jupyter Lab or VS Code and run the scripts from top down to recreate the analysis process and HTML map
 
 ---
 ## Results
 summarise key result & link to important figures or outputs
+The model shows decreasing training and validation losses, indicating that the model learned successfully. However, there are certain limitations and instabilities in the model performance. Overall, the model seems to be able to detect most green roof surfaces, but tends to overestimate the coverage. 
 
+Visualizations for the final model output (inference on test area) can be found under *results/figures/*
 ---
 ## Limitations
-important limitations, uncertainties, incomplete parts
+Important limitations of this project include:
+- OSM building footprint spatial misalignments  
+- Tree overlaps with roofs  
+- OSM building footprints don't include roof angle, sloped roofs also showed high NDVI values and were detected as green roof areas  
+- possibly non-optimal NDVI thresholding (too simplistic, including other factors would probably make the model more stable)
+- in general uncertainty and dependency of the reference labels  
 
 ---
 ## AI use
@@ -85,4 +101,4 @@ All AI-assisted content was reviewed and validated by me; the author of this tex
 
 ---
 ## Licence and citation
-Explain how the project code, figures or data may be reused if applicable
+The project code and ideas may be used for further research, when acknowledging the source accordingly.
